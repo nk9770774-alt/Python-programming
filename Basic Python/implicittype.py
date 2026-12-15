@@ -12,9 +12,16 @@ print(type(b))
 num=str(100)
 print(num)
 print(type(num))
-
 a=10
 print(a)
 print(type(a))
+# str="200"
+# x=int(str)
+# print(x)
+# print(type(x))
+y=100
+z=str(y)
+print(z)
+print(type(z))
 
 

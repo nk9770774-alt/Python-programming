@@ -1,0 +1,11 @@
+dic={
+    'Rollno':20,
+    'Class':'B.Tech',
+    'Name':'Nitin',
+    'Marks':99.9
+}
+print(dic)
+print(dic['Name'])
+print(dic['Marks'])
+dic['Name']='Nit'
+print(dic)
